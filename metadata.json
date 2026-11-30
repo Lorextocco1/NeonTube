@@ -1,0 +1,6 @@
+{
+  "name": "NeonTube",
+  "description": "Custom YouTube client with a neon touch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
